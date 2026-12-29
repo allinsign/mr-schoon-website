@@ -2,7 +2,7 @@ services:
   - type: web
     name: mr-schoon
     runtime: static
-    buildCommand: tar -xzf website.tar.gz && npm run build
+    buildCommand: tar -xzf website.tar.gz && node allintransfer-integration/install.mjs && npm run build
     staticPublishPath: ./dist
     autoDeployTrigger: commit
     headers:
