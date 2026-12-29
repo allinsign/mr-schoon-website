@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: mr-schoon
+    runtime: static
+    buildCommand: tar -xzf website.tar.gz && npm run build
+    staticPublishPath: ./dist
+    autoDeployTrigger: commit
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+    routes:
+      - type: redirect
+        source: /dakgoot-reinigen/
+        destination: /dakreiniging/dakgoot-reinigen/
+      - type: redirect
+        source: /dakkapel-reinigen/
+        destination: /dakreiniging/dakkapel-reinigen/
+      - type: redirect
+        source: /zonnepanelen-reinigen/
+        destination: /dakreiniging/zonnepanelen-reinigen/
