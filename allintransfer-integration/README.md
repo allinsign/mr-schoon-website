@@ -1,15 +1,13 @@
 # AllinTransfer websitewidget — eerste aansluiting Mr. Schoon
 
-Status: gebouwd en geautomatiseerd getest, nog NIET live geactiveerd.
+Status: live op Mr. Schoon. Gastuploads hebben geen e-mailcode nodig.
 
 ## Voor de klant
 
 Foto’s toevoegen opent een venster op de offertepagina. Maximaal 6 foto’s, 20 MB
-per foto en samen 100 MB (JPG, PNG, WebP, HEIC/HEIF). De klant bevestigt zijn
-e-mailadres met een code. Na bewezen succesvolle upload komt de downloadlink
+per foto en samen 100 MB (JPG, PNG, WebP, HEIC/HEIF). De klant hoeft voor Mr. Schoon geen e-mailadres of code op te geven. Na bewezen succesvolle upload komt de downloadlink
 automatisch in het bestaande veld `fotolink`. De klant verstuurt de offerte zelf.
-De foto’s blijven 7 dagen beschikbaar. Bestaande gratis account- en opslaglimieten
-gelden ook voor deze uploads. Een accountwachtwoord is niet nodig.
+De foto’s blijven 7 dagen beschikbaar. De gastupload heeft eigen limieten per bezoeker, site en uploadsessie; de gezamenlijke opslaglimieten blijven gelden. Een accountwachtwoord is niet nodig.
 
 ## Techniek en afbakening
 
@@ -23,7 +21,8 @@ Alleen het nieuwe widgetvenster kan op de ingeschreven websites laden. Gewone
 AllinTransfer-pagina’s en Mijn Allinsign blijven beschermd tegen embedding.
 De widget werkt zonder third-party cookies. De uploadsessie geeft uitsluitend
 toegang tot eigen nieuwe uploads, niet tot een accountoverzicht of de werkomgeving.
-Afzenders bevestigen hun eigen e-mailadres. Bestanden gebruiken de bestaande
+De normale AllinTransfer-site en andere widgets behouden hun e-mailverificatie.
+Mr. Schoon gebruikt uitsluitend een tijdelijke, afgeschermde gastuploadsessie. Bestanden gebruiken de bestaande
 versleutelde opslag; dit is geen end-to-end-versleuteling en geen malwarescan.
 
 De browser accepteert alleen resultaten van het eigen iframe, de juiste
