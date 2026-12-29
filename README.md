@@ -1,6 +1,6 @@
 # Mr. Schoon — website
 
-Website van Mr. Schoon met 33 pagina’s, 12 werkgebiedpagina’s, 47 foto’s en aanvraagroutes voor offertes en afspraken.
+Website van Mr. Schoon met 35 pagina’s, 12 werkgebiedpagina’s, 48 foto’s en aanvraagroutes voor offertes en afspraken.
 
 ## Deployen op Render
 
@@ -22,3 +22,4 @@ Bij de definitieve domeinkoppeling: stel `SITE_URL` in op het gekozen hoofdadres
 Pak `website.tar.gz` uit, wijzig de bestanden onder `site/` en controleer met `npm run build`. Vervang vervolgens het archief in deze repository. Publicatie op Render kan automatisch plaatsvinden na een wijziging in `main`.
 
 Het formulier opent een bericht in WhatsApp of een e-mailconcept. De bezoeker verstuurt dat zelf. Mr. Schoon bevestigt afspraken persoonlijk.
+
